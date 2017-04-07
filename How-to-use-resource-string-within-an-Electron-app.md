@@ -1,1 +1,0 @@
-Could you please explain how to use a resource-string within an Electron app?
